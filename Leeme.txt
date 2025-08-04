@@ -1,0 +1,91 @@
+
+░██████╗░░█████╗░██╗░░░░░██████╗░  ██╗░░░░░██╗███╗░░██╗███████╗
+██╔════╝░██╔══██╗██║░░░░░██╔══██╗  ██║░░░░░██║████╗░██║██╔════╝
+██║░░██╗░██║░░██║██║░░░░░██║░░██║  ██║░░░░░██║██╔██╗██║█████╗░░
+██║░░╚██╗██║░░██║██║░░░░░██║░░██║  ██║░░░░░██║██║╚████║██╔══╝░░
+╚██████╔╝╚█████╔╝███████╗██████╔╝  ███████╗██║██║░╚███║███████╗
+░╚═════╝░░╚════╝░╚══════╝╚═════╝░  ╚══════╝╚═╝╚═╝░░╚══╝╚══════╝     
+     
+                                  T R A D I N G   B O T
+
+
+==============================
+🚀 INSTALACIÓN RÁPIDA
+==============================
+
+Dependiendo del sistema de seguridad que uses, seguí los pasos correspondientes:
+
+----------------------------------------
+🪟 SI USÁS WINDOWS DEFENDER
+----------------------------------------
+
+1. 📦 Extraé el archivo setup.zip  
+   Contraseña: goldline
+
+2. 🛠️ Ejecutá setup.exe para aplicar configuraciones necesarias.
+
+3. 🤖 Abrí el bot e ingresar email y password reales de cuenta Iqoption,
+y esperá las señales de trading (tardan entre 10min - 15min en dar la primer señal).
+
+
+----------------------------------------
+🛡️ SI USÁS OTRO ANTIVIRUS (Ej: Avast, Kaspersky, etc.)
+----------------------------------------
+
+1. 💬 Entrá a https://chat.openai.com/chat
+
+2. 🔍 Preguntale:  
+   ¿Cómo excluir una carpeta en [nombre de tu antivirus]?
+
+3. 📁 Creá una carpeta exclusiva donde vas a instalar el bot.
+
+4. ❌ Desactivá temporalmente tu antivirus.
+
+5. ➕ Añadí la carpeta a la lista de exclusiones de tu antivirus.
+
+6. 📁 Descargá y colocá setup.zip dentro de esa carpeta.
+
+7. 📦 Extraé setup.zip dentro de esa carpeta.  
+   Contraseña: goldline
+
+8. 🛠️ Ejecutá fixer.exe
+
+9. 🤖 Abrí el bot e ingresar email y password reales de cuenta Iqoption,
+y esperá las señales de trading (tardan entre 10min - 15min en dar la primer señal).
+
+10. ✅ (Opcional) Reactivá tu antivirus.
+
+
+
+----------------------------------------
+🛡️ SEGUIS SIN PODER ABRIR EL BOT?
+----------------------------------------
+
+1. ❌ Desactiva Anti virus.
+
+2. 📦 Ejecuta Installer e installa el Setup.exe
+
+3. 🤖 Usa el bot sin activar el Anti virus.
+
+4. ✅ (Opcional) Cuando dejes de usar el bot vuelve a activar el Anti virus.
+
+
+
+==============================
+⚠️ IMPORTANTE
+==============================
+
+- Algunos antivirus pueden detectar falsos positivos por el tipo de funciones que usa el bot.
+- El archivo fixer.exe prepara el entorno para el correcto funcionamiento. No es malicioso.
+- Asegurate de tener conexión estable a internet.
+
+
+==============================
+📞 SOPORTE
+==============================
+
+¿Problemas con la instalación?  
+Contactanos por Telegram https://t.me/botandtrade
+
+¡Gracias por usar GoldLine Bot! 📈  
+¡Que tengas buen trading!
